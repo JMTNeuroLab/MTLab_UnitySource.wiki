@@ -49,4 +49,4 @@ Welcome to the MTLab_UnitySource wiki!
         * [[Overview|3.2-Software-Architecture#Overview]]
 * [[Task Programming|4.-Programming-tasks-in-Unity]]
 
-* [[Troubleshooting|5.-Misc-and-Troubleshooting]]
+* [[Troubleshooting|6.-Misc-and-Troubleshooting]]
