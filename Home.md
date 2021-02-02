@@ -50,3 +50,4 @@ Welcome to the MTLab_UnitySource wiki!
 * [[Task Programming|4.-Programming-tasks-in-Unity]]
 * [[Complete crash course: from task design to execution|5.-Complete-crash-course:-from-task-design-to-execution]]
 * [[Troubleshooting|6.-Troubleshooting]]
+* [[Miscellaneous Information|7.-Miscellaneous]]
